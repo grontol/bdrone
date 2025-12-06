@@ -1,0 +1,31 @@
+{
+  "name": "bdrone-be",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "bun --watch src/main.ts",
+    "check": "tsc --noEmit",
+    "build": "tsc && tsc-alias",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.10.1",
+    "tsc-alias": "^1.8.16",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.0.1",
+    "uuid": "^13.0.0",
+    "zod": "^4.1.13"
+  }
+}
